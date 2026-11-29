@@ -1,0 +1,3 @@
+(in millions, except percentages) MAUs 248 191 57 30 % MAUs were 248 million as of September 30, 2019 and 191 million as of September 30, 2018
+(in millions, except percentages) Premium Subscribers 113 87 26 31 % Premium Subscribers were 113 million as of September 30, 2019 and 87 million as of September 30, 2018
+(in millions, except percentages) Ad-Supported MAUs 141 109 32 29 % Ad-Supported MAUs were 141 million as of September 30, 2019 and 109 million as of September 30, 2018

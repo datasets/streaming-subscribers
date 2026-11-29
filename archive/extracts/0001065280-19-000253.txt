@@ -1,0 +1,38 @@
+TABLE 1
+(in millions except per share data and Streaming Content Obligations)	Q2'18	Q3'18	Q4'18	Q1'19	Q2'19	Q3'19 Forecast
+Revenue	$	3,907	$	3,999	$	4,187	$	4,521	$	4,923	$	5,250
+Y/Y % Growth	40.3	%	34.0	%	27.4	%	22.2	%	26.0	%	31.3	%
+Operating Income	$	462	$	481	$	216	$	459	$	706	$	833
+Operating Margin	11.8	%	12.0	%	5.2	%	10.2	%	14.3	%	15.9	%
+Net Income	$	384	$	403	$	134	$	344	$	271	$	470
+Diluted EPS	$	0.85	$	0.89	$	0.30	$	0.76	$	0.60	$	1.04
+Global Streaming Paid Memberships	124.35	130.42	139.26	148.86	151.56	158.56
+Y/Y % Growth	25.6	%	25.4	%	25.9	%	25.2	%	21.9	%	21.6	%
+Global Streaming Paid Net Additions	5.45	6.07	8.84	9.60	2.70	7.00
+Net cash (used in) operating activities	$	(518	)	$	(690	)	$	(1,235	)	$	(380	)	$	(544	)
+Free Cash Flow*	$	(559	)	$	(859	)	$	(1,315	)	$	(460	)	$	(594	)
+Adjusted EBITDA**	$	563	$	584	$	328	$	584	$	836
+Shares (FD)	451.6	451.9	451.1	451.9	452.2
+Streaming Content Obligations*** ($B)	18.4	18.6	19.3	18.9	18.5
+Note: Figures are consolidated, including DVD.
+* Free cash flow represents Net Cash (used in) operating activities adjusted for acquisition of DVD content assets, purchases of property and equipment and change in other assets
+** Adjusted EBITDA represents net income before interest expense and other income/expense, income taxes, depreciation and amortization of property and equipment and further adjusted to exclude other non-cash charges or non-recurring items
+*** Corresponds to our total known streaming content obligations as defined in our financial statements and related notes in our most recently filed SEC Form 10-K
+TABLE 2
+(in millions)	Q2'18	Q3'18	Q4'18	Q1'19	Q2'19	Q3'19 Forecast
+US Streaming:
+Revenue	$	1,893	$	1,937	$	1,996	$	2,074	$	2,299	$	2,400
+Contribution Profit*	$	672	$	688	$	590	$	713	$	852	$	923
+Contribution Margin*	35.5	%	35.5	%	29.6	%	34.4	%	37.1	%	38.5	%
+Paid Memberships	55.96	56.96	58.49	60.23	60.10	60.90
+Paid Net Additions	0.87	1.00	1.53	1.74	(0.13	)	0.80
+Free Trials	1.42	1.51	2.07	1.56	1.58
+International Streaming:
+Revenue	$	1,921	$	1,973	$	2,106	$	2,367	$	2,548	$	2,778
+Contribution Profit*	$	188	$	218	$	82	$	274	$	416	$	503
+Contribution Margin*	9.8	%	11.0	%	3.9	%	11.6	%	16.3	%	18.1	%
+Paid Memberships	68.39	73.46	80.77	88.63	91.46	97.66
+Paid Net Additions	4.58	5.07	7.31	7.86	2.83	6.20
+Free Trials	4.37	5.17	7.13	5.00	4.48
+*Certain prior period amounts have been reclassified from G&A to Cost of revenues and Marketing and from Tech & Dev to Cost of revenues to conform to current period presentation
+Note: As announced in our Q3'18 investor letter, we will cease reporting end-of-quarter free trial count in January of 2020.

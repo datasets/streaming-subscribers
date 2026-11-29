@@ -1,0 +1,3 @@
+(in millions, except percentages) MAUs 286 217 69 31 % MAUs were 286 million as of March 31, 2020 and 217 million as of March 31, 2019
+(in millions, except percentages) Premium Subscribers 130 100 30 31 % Premium Subscribers were 130 million as of March 31, 2020 and 100 million as of March 31, 2019
+(in millions, except percentages) Ad-Supported MAUs 163 123 40 32 % Ad-Supported MAUs were 163 million as of March 31, 2020 and 123 million as of March 31, 2019

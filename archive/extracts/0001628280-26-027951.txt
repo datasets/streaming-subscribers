@@ -1,0 +1,3 @@
+(in millions, except percentages) MAUs 761 678 83 12 % MAUs were 761 million as of March 31, 2026 and 678 million as of March 31, 2025
+(in millions, except percentages) Premium Subscribers 293 268 25 9 % Premium Subscribers were 293 million as of March 31, 2026 and 268 million as of March 31, 2025
+(in millions, except percentages) Ad-Supported MAUs 483 423 60 14 % Ad-Supported MAUs were 483 million as of March 31, 2026 and 423 million as of March 31, 2025

@@ -1,0 +1,11 @@
+{
+  "retrieved": "2026-11-29",
+  "user_agent": "DataHub Research hello@datahub.io",
+  "submissions": {
+    "netflix": "https://data.sec.gov/submissions/CIK0001065280.json",
+    "disney": "https://data.sec.gov/submissions/CIK0001744489.json",
+    "spotify": "https://data.sec.gov/submissions/CIK0001639920.json"
+  },
+  "filings": 128,
+  "extracts": 113
+}

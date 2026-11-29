@@ -1,0 +1,65 @@
+TABLE 1
+(in millions except per share data and Streaming Content Obligations)	Q4'18	Q1'19	Q2'19	Q3'19	Q4'19	Q1'20 Forecast
+Revenue	$	4,187	$	4,521	$	4,923	$	5,245	$	5,467	$	5,731
+Y/Y % Growth	27.4	%	22.2	%	26.0	%	31.1	%	30.6	%	26.8	%
+Operating Income	$	216	$	459	$	706	$	980	$	459	$	1,033
+Operating Margin	5.2	%	10.2	%	14.3	%	18.7	%	8.4	%	18.0	%
+Net Income	$	134	$	344	$	271	$	665	$	587	$	750
+Diluted EPS	$	0.30	$	0.76	$	0.60	$	1.47	$	1.30	$	1.66
+Global Streaming Paid Memberships	139.26	148.86	151.56	158.33	167.09	174.09
+Y/Y % Growth	25.9	%	25.2	%	21.9	%	21.4	%	20.0	%	16.9	%
+Global Streaming Paid Net Additions	8.84	9.60	2.70	6.77	8.76	7.00
+Net cash (used in) operating activities	$	(1,235)	$	(380)	$	(544)	$	(502)	$	(1,462)
+Free Cash Flow*	$	(1,315)	$	(460)	$	(594)	$	(551)	$	(1,670)
+Adjusted EBITDA**	$	328	$	584	$	836	$	1,107	$	586
+Shares (FD)	451.1	451.9	452.2	451.6	451.4
+Streaming Content Obligations*** ($B)	19.3	18.9	18.5	19.1	19.5
+Note: Figures are consolidated, including DVD.
+* Free cash flow represents Net Cash (used in) operating activities adjusted for purchases of property and equipment and change in other assets
+** Adjusted EBITDA represents net income before interest expense and other income/expense, income taxes, depreciation and amortization of property and equipment and further adjusted to exclude other non-cash charges or non-recurring items
+*** Corresponds to our total known streaming content obligations as defined in our financial statements and related notes in our most recently filed SEC Form 10-K
+TABLE 2
+(in millions)	Q4'18	Q1'19	Q2'19	Q3'19	Q4'19
+UCAN Streaming:
+Revenue	$	2,161	$	2,257	$	2,501	$	2,621	$	2,672
+Paid Memberships	64.76	66.63	66.50	67.11	67.66
+Paid Net Additions	1.75	1.88	(0.13)	0.61	0.55
+ARPU	$	11.28	$	11.45	$	12.52	$	13.08	$	13.22
+Y/Y % Growth	10	%	4	%	12	%	17	%	17	%
+F/X Neutral Y/Y % ARPU Growth	10	%	4	%	13	%	17	%	17	%
+EMEA:
+Revenue	$	1,097	$	1,233	$	1,319	$	1,428	$	1,563
+Paid Memberships	37.82	42.54	44.23	47.36	51.78
+Paid Net Additions	3.98	4.72	1.69	3.13	4.42
+ARPU	$	10.20	$	10.23	$	10.13	$	10.40	$	10.51
+Y/Y % Growth	3	%	(4)	%	(6)	%	1	%	3	%
+F/X Neutral Y/Y % ARPU Growth	6	%	2	%	3	%	6	%	7	%
+LATAM:
+Revenue	$	567	$	630	$	677	$	741	$	746
+Paid Memberships	26.08	27.55	27.89	29.38	31.42
+Paid Net Additions	1.96	1.47	0.34	1.49	2.04
+ARPU	$	7.53	$	7.84	$	8.14	$	8.63	$	8.18
+Y/Y % Growth	(13)	%	(11)	%	(5)	%	8	%	9	%
+F/X Neutral Y/Y % ARPU Growth	6	%	7	%	12	%	17	%	18	%
+APAC:
+Revenue	$	277	$	320	$	349	$	382	$	418
+Paid Memberships	10.61	12.14	12.94	14.49	16.23
+Paid Net Additions	1.15	1.53	0.80	1.54	1.75
+ARPU	$	9.19	$	9.37	$	9.29	$	9.29	$	9.07
+Y/Y % Growth	(4)	%	(2)	%	(1)	%	—	%	(1)	%
+F/X Neutral Y/Y % ARPU Growth	2	%	3	%	5	%	3	%	—	%
+TABLE 3
+(in millions)	Q4'18	Q1'19	Q2'19	Q3'19	Q4'19
+US Streaming:
+Revenue	$	1,996	$	2,074	$	2,299	$	2,413	$	2,458
+Contribution Profit*	$	590	$	713	$	852	$	991	$	757
+Contribution Margin*	29.6	%	34.4	%	37.1	%	41.1	%	30.8	%
+Paid Memberships	58.49	60.23	60.10	60.62	61.04
+Paid Net Additions	1.53	1.74	(0.13)	0.52	0.42
+International Streaming:
+Revenue	$	2,106	$	2,367	$	2,548	$	2,760	$	2,941
+Contribution Profit*	$	82	$	274	$	416	$	558	$	328
+Contribution Margin*	3.9	%	11.6	%	16.3	%	20.2	%	11.2	%
+Paid Memberships	80.77	88.63	91.46	97.71	106.05
+Paid Net Additions	7.31	7.86	2.83	6.26	8.33
+*Certain prior period amounts have been reclassified from G&A to Cost of revenues and Marketing and from Tech & Dev. to Cost of revenues to conform to current period presentation

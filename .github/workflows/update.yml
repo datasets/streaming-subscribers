@@ -1,0 +1,39 @@
+# Refetches Netflix, Disney and Spotify filings from SEC EDGAR and rebuilds the CSVs.
+# Only Spotify still reports subscriber counts: it files its interim report (6-K) about
+# three to four weeks after each quarter ends and its annual report (20-F) in early February.
+# This runs on the 15th of February, May, August and November and commits only when the
+# data changed. The refresh cadence declared in datapackage.json is quarterly.
+# EDGAR requests send the User-Agent in scripts/lib.mjs (SEC requires a contact email).
+name: update
+on:
+  schedule:
+    - cron: "17 13 15 2,5,8,11 *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: update
+  cancel-in-progress: false
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Fetch filings from SEC EDGAR
+        run: node scripts/fetch.mjs
+      - name: Build CSVs
+        run: node scripts/build.mjs
+      - name: Commit if the data changed
+        run: |
+          if git diff --quiet -- data/; then
+            echo "Subscriber data unchanged; nothing to commit"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/ archive/
+          git commit -m "Update streaming subscribers from SEC EDGAR ($(date -u +%Y-%m-%d))"
+          git push

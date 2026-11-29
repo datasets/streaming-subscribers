@@ -1,0 +1,48 @@
+TABLE 1
+(in millions except per share data)	Q2 '11	Q3 '11	Q4 '11	Q1 '12	Q2 '12
+Domestic Streaming:
+Net Subscription Additions	—	—	0.22	1.74	0.53
+Total Subscriptions	—	21.45	21.67	23.41	23.94
+Paid Subscriptions	—	20.51	20.15	22.02	22.69
+Revenue	—	—	$	476	$	507	$	533
+Contribution Profit	—	—	$	52	$	67	$	83
+Contribution Margin	—	—	10.9	%	13.2	%	15.6	%
+International Streaming:
+Net Subscription Additions	0.16	0.51	0.38	1.21	0.56
+Total Subscriptions	0.97	1.48	1.86	3.07	3.62
+Paid Subscriptions	0.86	0.99	1.45	2.41	3.02
+Revenue	$	19	$	23	$	29	$	43	$	65
+Contribution Profit (Loss)	$	(9	)	$	(23	)	$	(60	)	$	(103	)	$	(89	)
+Domestic DVD:
+Net Subscription Additions	—	—	(2.76)	(1.08)	(0.85)
+Total Subscriptions	—	13.93	11.17	10.09	9.24
+Paid Subscriptions	—	13.81	11.04	9.96	9.15
+Revenue	—	—	$	370	$	320	$	291
+Contribution Profit	—	—	$	194	$	146	$	134
+Contribution Margin	—	—	52.4	%	45.6	%	46.0%
+Global:
+Revenue	$	789	$	822	$	876	$	870	$	889
+Net Income (Loss)	$	68	$	62	$	35	$	(5	)	$	6
+EPS	$	1.26	$	1.16	$	0.64	$	(0.08	)	$	0.11
+Free Cash Flow	$	60	$	14	$	34	$	2	$	11
+Shares (FD)	53.9	53.9	55.4	55.5	58.8
+TABLE 2
+Q3 2012 Guidance
+Domestic Streaming:
+Total Subscriptions	24.9 m to 25.7 m
+Paid Subscriptions	23.5 m to 24.1 m
+Revenue	$552 m to $559 m
+Contribution Profit	$85 m to $95 m
+International Streaming
+Total Subscriptions	3.9 m to 4.4 m
+Paid Subscriptions	3.3 m to 3.8 m
+Revenue	$72 m to $79 m
+Contribution Profit (Loss)	($105 m) to ($93 m)
+Domestic DVD:
+Total Subscriptions	8.35 m to 8.65 m
+Paid Subscriptions	8.3 m to 8.6 m
+Revenue	$266 m to $273 m
+Contribution Profit	$120 m to $132 m
+Consolidated Global:
+Net Income (Loss)	($6 m) to $8 m
+EPS	($0.10) to $0.14

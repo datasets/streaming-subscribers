@@ -1,0 +1,2 @@
+WINDOW
+number of paid subscribers (1) (in millions) for Disney+, ESPN+ and Hulu as of: October 2, 2021 October 3, 2020 % Change Better (Worse) Disney+ (2) 118.1 73.7 60 %

@@ -1,0 +1,3 @@
+(in millions, except percentages) MAUs 602 489 406 113 23 % 83 20 % MAUs were 602 million as of December 31, 2023
+(in millions, except percentages) Premium Subscribers 236 205 180 31 15 % 25 14 % Premium Subscribers were 236 million as of December 31, 2023
+(in millions, except percentages) Ad-Supported MAUs 379 295 236 84 28 % 59 25 % Ad-Supported MAUs were 379 million as of December 31, 2023

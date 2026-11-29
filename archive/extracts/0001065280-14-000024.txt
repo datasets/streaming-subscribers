@@ -1,0 +1,31 @@
+TABLE 1
+(in millions except per share data and Streaming Content Obligations)	Q3 '13	Q4 '13	Q1 '14	Q2 '14	Q3 '14	Q4 '14 Forecast
+Total Streaming:
+Revenue	$	884	$	962	$	1,066	$	1,146	$	1,223	$	1,305
+Contribution Profit	$	92	$	117	$	166	$	212	$	220	$	165
+Contribution Margin	10.4	%	12.2	%	15.6	%	18.5	%	18.0	%	12.6	%
+Paid Members	38.01	41.43	46.14	47.99	50.65	54.10
+Total Members	40.28	44.35	48.35	50.05	53.06	57.06
+Net Additions	2.73	4.07	4.00	1.69	3.02	4.00
+Domestic Streaming:
+Revenue	$	701	$	741	$	799	$	838	$	877	$	917
+Contribution Profit	$	166	$	174	$	201	$	227	$	251	$	260
+Contribution Margin	23.7	%	23.4	%	25.2	%	27.1	%	28.6	%	28.4	%
+Paid Members	29.93	31.71	34.38	35.09	36.27	37.62
+Total Members	31.09	33.42	35.67	36.24	37.22	39.07
+Net Additions	1.29	2.33	2.25	0.57	0.98	1.85
+International Streaming:
+Revenue	$	183	$	221	$	267	$	307	$	346	$	388
+Contribution Profit (Loss)	$	(74	)	$	(57	)	$	(35	)	$	(15	)	$	(31	)	$	(95	)
+Contribution Margin	-40.6	%	-25.9	%	-13.1	%	-5.0	%	-8.9	%	-24.5	%
+Paid Members	8.08	9.72	11.76	12.91	14.39	16.49
+Total Members	9.19	10.93	12.68	13.80	15.84	17.99
+Net Additions	1.44	1.74	1.75	1.12	2.04	2.15
+Total (including DVD):
+Operating Income	$	57	$	82	$	98	$	130	$	110	$	57
+Net Income	$	32	$	48	$	53	$	71	$	59	$	27
+EPS	$	0.52	$	0.79	$	0.86	$	1.15	$	0.96	$	0.44
+Free Cash Flow	$	7	$	5	$	8	$	16	$	(74	)
+Shares (FD)	61	61.3	61.5	61.6	61.8
+Streaming Content Obligations* ($B)	$	6.5	$	7.3	$	7.1	$	7.7	$	8.9
+*Corresponds to our total known streaming content obligations as defined in our financial statements and related notes in our most recently filed SEC Form 10-K

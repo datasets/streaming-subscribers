@@ -1,0 +1,3 @@
+(in millions, except percentages) MAUs 170 131 39 30 % -24- MAUs were 170 million as of March 31, 2018 and 131 million as of March 31, 2017
+(in millions, except percentages) Premium Subscribers 75 52 23 45 % Premium Subscribers were 75 million as of March 31, 2018 and 52 million as of March 31, 2017
+(in millions, except percentages) Ad-Supported MAUs 99 82 17 21 % Ad-Supported MAUs were 99 million as of March 31, 2018 and 82 million as of March 31, 2017

@@ -1,0 +1,35 @@
+TABLE 1
+(in millions except per share data and Streaming Content Obligations)	Q4 '15	Q1 '16	Q2 '16	Q3 '16	Q4'16	Q1'17 Forecast
+Total Streaming:
+Revenue	$	1,672	$	1,813	$	1,966	$	2,158	$	2,351	$	2,516
+Contribution Profit	$	270	$	309	$	345	$	407	$	470	$	623
+Contribution Margin	16.2	%	17.0	%	17.6	%	18.8	%	20.0	%	24.8	%
+Paid Memberships	70.84	77.71	79.90	83.28	89.09	95.34
+Total Memberships	74.76	81.50	83.18	86.74	93.80	99.00
+Net Additions	5.59	6.74	1.68	3.57	7.05	5.20
+US Streaming:
+Revenue	$	1,106	$	1,161	$	1,208	$	1,304	$	1,403	$	1,471
+Contribution Profit	$	379	$	413	$	414	$	475	$	536	$	607
+Contribution Margin	34.3	%	35.5	%	34.3	%	36.4	%	38.2	%	41.3	%
+Paid Memberships	43.40	45.71	46.00	46.48	47.91	49.86
+Total Memberships	44.74	46.97	47.13	47.50	49.43	50.93
+Net Additions	1.56	2.23	0.16	0.37	1.93	1.50
+International Streaming:
+Revenue	$	566	$	652	$	758	$	853	$	948	$	1,045
+Contribution Profit (Loss)	$	(109	)	$	(104	)	$	(69	)	$	(69	)	$	(67	)	$	16
+Contribution Margin	-19.2	%	-16.0	%	-9.1	%	-8.0	%	-7.0	%	1.5	%
+Paid Memberships	27.44	31.99	33.89	36.80	41.19	45.48
+Total Memberships	30.02	34.53	36.05	39.25	44.37	48.07
+Net Additions	4.04	4.51	1.52	3.20	5.12	3.70
+Total (including DVD):
+Operating Income	$	60	$	49	$	70	$	106	$	154	$	239
+Operating Margin	3.3	%	2.5	%	3.3	%	4.6	%	6.2	%	9.1	%
+Net Income*	$	43	$	28	$	41	$	52	$	67	$	165
+EPS*	$	0.10	$	0.06	$	0.09	$	0.12	$	0.15	$	0.37
+Net cash (used in) operating activities	$	(245	)	$	(229	)	$	(226	)	$	(462	)	$	(557	)
+Free Cash Flow	$	(276	)	$	(261	)	$	(254	)	$	(506	)	$	(639	)
+EBITDA	$	111	$	107	$	129	$	164	$	212
+Shares (FD)*	438.3	438.0	438.2	438.4	440.1
+Streaming Content Obligations** ($B)	10.9	12.3	13.2	14.4	14.5
+* Q4'15 Net Income/EPS includes a $13m / $0.03 benefit from a tax accrual release related to resolution of tax audits.
+**Corresponds to our total known streaming content obligations as defined in our financial statements and related notes in our most recently filed SEC Form 10-K

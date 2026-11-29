@@ -1,0 +1,36 @@
+TABLE 1
+(in millions except per share data and Streaming Content Obligations)	Q2 '16	Q3 '16	Q4'16	Q1'17	Q2'17	Q3'17 Forecast
+Total (Including DVD):
+Revenue	$	2,105	$	2,290	$	2,478	$	2,637	$	2,785	$	2,969
+Y/Y % Growth	28.0	%	31.7	%	35.9	%	34.7	%	32.3	%	29.6	%
+Operating Income	$	70	$	106	$	154	$	257	$	128	$	204
+Operating Margin	3.3	%	4.6	%	6.2	%	9.7	%	4.6	%	6.9	%
+Net Income	$	41	$	52	$	67	$	178	$	66	$	143
+Diluted EPS	$	0.09	$	0.12	$	0.15	$	0.40	$	0.15	$	0.32
+Total Streaming:
+Revenue	$	1,966	$	2,158	$	2,351	$	2,516	$	2,671	$	2,859
+Y/Y % Growth	32.8	%	36.5	%	40.6	%	38.8	%	35.8	%	32.5	%
+Paid Memberships	79.90	83.28	89.09	94.36	99.04	103.64
+Total Memberships	83.18	86.74	93.80	98.75	103.95	108.35
+Net Additions	1.68	3.57	7.05	4.95	5.20	4.40
+US Streaming:
+Revenue	$	1,208	$	1,304	$	1,403	$	1,470	$	1,505	$	1,553
+Contribution Profit	$	414	$	475	$	536	$	606	$	560	$	576
+Contribution Margin	34.3	%	36.4	%	38.2	%	41.2	%	37.2	%	37.1	%
+Paid Memberships	46.00	46.48	47.91	49.38	50.32	51.32
+Total Memberships	47.13	47.50	49.43	50.85	51.92	52.67
+Net Additions	0.16	0.37	1.93	1.42	1.07	0.75
+International Streaming:
+Revenue	$	758	$	853	$	948	$	1,046	$	1,165	$	1,306
+Contribution Profit (Loss)	$	(69	)	$	(69	)	$	(67	)	$	43	$	(13	)	$	30
+Contribution Margin	(9.1	)%	(8.0	)%	(7.0	)%	4.1	%	(1.1	)%	2.3	%
+Paid Memberships	33.89	36.80	41.19	44.99	48.71	52.31
+Total Memberships	36.05	39.25	44.37	47.89	52.03	55.68
+Net Additions	1.52	3.20	5.12	3.53	4.14	3.65
+Consolidated:
+Net cash (used in) operating activities	$	(226	)	$	(462	)	$	(557	)	$	(344	)	$	(535	)
+Free Cash Flow	$	(254	)	$	(506	)	$	(639	)	$	(423	)	$	(608	)
+EBITDA	$	129	$	164	$	212	$	317	$	190
+Shares (FD)	438.2	438.4	440.1	445.5	446.3
+Streaming Content Obligations* ($B)	13.2	14.4	14.5	15.3	15.7
+*Corresponds to our total known streaming content obligations as defined in our financial statements and related notes in our most recently filed SEC Form 10-K

@@ -1,0 +1,45 @@
+TABLE 1
+(in millions except per share data)	Q1 '12	Q2 '12	Q3 '12	Q4 '12	Q1 '13
+Domestic Streaming:
+Net Additions	1.74	0.53	1.16	2.05	2.03
+Total Members	23.41	23.94	25.10	27.15	29.17
+Paid Members	22.02	22.69	23.80	25.47	27.91
+Revenue	$	507	$	533	$	556	$	589	$	639
+Contribution Profit*	$	72	$	87	$	96	$	113	$	131
+Contribution Margin*	14.3	%	16.4	%	17.2	%	19.2	%	20.6	%
+International Streaming:
+Net Additions	1.21	0.56	0.69	1.81	1.02
+Total Members	3.07	3.62	4.31	6.12	7.14
+Paid Members	2.41	3.02	3.69	4.89	6.33
+Revenue	$	43	$	65	$	78	$	101	$	142
+Contribution Profit (Loss)	$	(103	)	$	(89	)	$	(92	)	$	(105	)	$	(77	)
+Domestic DVD:
+Total Members	10.09	9.24	8.61	8.22	7.98
+Revenue	$	320	$	291	$	271	$	254	$	243
+Contribution Profit	$	146	$	134	$	131	$	128	$	113
+Global:
+Revenue	$	870	$	889	$	905	$	945	$	1,024
+Operating Income (Loss)	$	(2	)	$	16	$	16	$	20	$	32
+Net Income (Loss) **	$	(5	)	$	6	$	8	$	8	$	3
+Net Income Excluding Debt Extinguishment Loss	$	—	$	—	$	—	$	—	$	19
+EPS**	$	(0.08	)	$	0.11	$	0.13	$	0.13	$	0.05
+EPS Excluding Debt Extinguishment Loss	$	—	$	—	$	—	$	—	$	0.31
+Free Cash Flow	$	2	$	11	$	(20	)	$	(51	)	$	(42	)
+Shares (FD)	55.5	58.8	58.7	59.1	60.1
+TABLE 2
+Q2 2013 Guidance
+Domestic Streaming:
+Total members	29.40 m to 30.05 m
+Paid members	28.25 m to 28.85 m
+Revenue	$665 m to $673 m
+Contribution Profit	$139 m to $149 m
+International Streaming:
+Total members	7.3 m to 7.9 m
+Paid members	6.7 m to 7.2 m
+Revenue	$156 m to $170 m
+Contribution Profit (Loss)	($81 m) to ($65 m)
+Domestic DVD:
+Contribution Profit	$100 m to $112 m
+Consolidated Global:
+Net Income (Loss)	$14 m to $29 m
+EPS	$0.23 to $0.48

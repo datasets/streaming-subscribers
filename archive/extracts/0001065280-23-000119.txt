@@ -1,0 +1,44 @@
+TABLE 1
+(in millions except per share data)	Q1'22	Q2'22	Q3'22	Q4'22	Q1'23	Q2'23 Forecast
+Revenue	$	7,868	$	7,970	$	7,926	$	7,852	$	8,162	$	8,242
+Y/Y % Growth	9.8	%	8.6	%	5.9	%	1.9	%	3.7	%	3.4	%
+Operating Income	$	1,972	$	1,578	$	1,533	$	550	$	1,714	$	1,565
+Operating Margin	25.1	%	19.8	%	19.3	%	7.0	%	21.0	%	19.0	%
+Net Income	$	1,597	$	1,441	$	1,398	$	55	$	1,305	$	1,283
+Diluted EPS	$	3.53	$	3.20	$	3.10	$	0.12	$	2.88	$	2.84
+Global Streaming Paid Memberships	221.64	220.67	223.09	230.75	232.50
+Y/Y % Growth	6.7	%	5.5	%	4.5	%	4.0	%	4.9	%
+Global Streaming Paid Net Additions	(0.20)	(0.97)	2.41	7.66	1.75
+Net cash provided by operating activities	$	923	$	103	$	557	$	444	$	2,179
+Free Cash Flow	$	802	$	13	$	472	$	332	$	2,117
+Shares (FD)	453.0	450.2	450.3	451.6	452.4
+TABLE 2
+(in millions)	Q1'22	Q2'22	Q3'22	Q4'22	Q1'23
+UCAN Streaming:
+Revenue	$	3,350	$	3,538	$	3,602	$	3,595	$	3,609
+Paid Memberships	74.58	73.28	73.39	74.30	74.40
+Paid Net Additions	(0.64)	(1.30)	0.10	0.91	0.10
+Average Revenue per Membership	$	14.91	$	15.95	$	16.37	$	16.23	$	16.18
+Y/Y % Growth	5	%	10	%	12	%	10	%	9	%
+F/X Neutral Y/Y % Growth	5	%	10	%	12	%	10	%	9	%
+EMEA:
+Revenue	$	2,562	$	2,457	$	2,376	$	2,350	$	2,518
+Paid Memberships	73.73	72.97	73.53	76.73	77.37
+Paid Net Additions	(0.30)	(0.77)	0.57	3.20	0.64
+Average Revenue per Membership	$	11.56	$	11.17	$	10.81	$	10.43	$	10.89
+Y/Y % Growth	—	%	(4)	%	(7)	%	(10)	%	(6)	%
+F/X Neutral Y/Y % Growth	6	%	6	%	7	%	5	%	1	%
+LATAM:
+Revenue	$	999	$	1,030	$	1,024	$	1,017	$	1,070
+Paid Memberships	39.61	39.62	39.94	41.70	41.25
+Paid Net Additions	(0.35)	0.01	0.31	1.76	(0.45)
+Average Revenue per Membership	$	8.37	$	8.67	$	8.58	$	8.30	$	8.60
+Y/Y % Growth	13	%	16	%	9	%	2	%	3	%
+F/X Neutral Y/Y % Growth	20	%	15	%	16	%	7	%	8	%
+APAC:
+Revenue	$	917	$	908	$	889	$	857	$	934
+Paid Memberships	33.72	34.80	36.23	38.02	39.48
+Paid Net Additions	1.09	1.08	1.43	1.80	1.46
+Average Revenue per Membership	$	9.21	$	8.83	$	8.34	$	7.69	$	8.03
+Y/Y % Growth	(5)	%	(9)	%	(13)	%	(17)	%	(13)	%
+F/X Neutral Y/Y % Growth	1	%	(2)	%	(3)	%	(4)	%	(6)	%

@@ -1,0 +1,3 @@
+(in millions, except percentages) MAUs 406 345 271 61 18 % 74 27 % MAUs were 406 million as of December 31, 2021
+(in millions, except percentages) Premium Subscribers 180 155 124 25 16 % 30 24 % Premium Subscribers were 180 million as of December 31, 2021
+(in millions, except percentages) Ad-Supported MAUs 236 199 153 37 19 % 46 30 % Ad-Supported MAUs were 236 million as of December 31, 2021

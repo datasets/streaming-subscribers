@@ -1,0 +1,377 @@
+{
+  "name": "streaming-subscribers",
+  "title": "Streaming Subscribers as Reported by Netflix, Disney+ and Spotify, Quarterly (SEC Filings)",
+  "description": "Quarterly subscriber counts as each company reports them in its SEC filings: Netflix paid memberships and paid net additions, global and by region (2010 to Q4 2024, when Netflix stopped reporting them); Disney+ paid subscribers by Disney's own segments (launch in fiscal 2020 to fiscal 2025, when Disney stopped reporting them); and Spotify monthly active users, Premium Subscribers and ad-supported MAUs (end-2016 to Q3 2026, continuing). One series per company measure, each with its own definition, unit and end date; series are not added up across companies. Each row gives the latest reported figure with the first-reported figure alongside, and cites the filing's accession number and URL. Updated quarterly from SEC EDGAR.",
+  "version": "1.0.0",
+  "status": "monitored",
+  "homepage": "https://github.com/datasets/streaming-subscribers",
+  "licenses": [
+    {
+      "name": "other-pd",
+      "title": "Public domain factual subscriber counts. Source: Netflix, Inc., The Walt Disney Company and Spotify Technology S.A., via SEC EDGAR. Short quotations provide provenance; this label does not assert that the companies' complete filings are public domain. Counts of subscribers are facts, which US copyright does not protect, and the SEC says \"Information presented on sec.gov is considered public information and may be copied or further distributed by users of the web site without the SEC's permission. Please consider appropriate citation to the SEC as the source.\"",
+      "path": "https://www.sec.gov/about/privacy-information"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Netflix, Inc. filings on SEC EDGAR (CIK 0001065280): quarterly shareholder letters (8-K exhibit 99.1) and the December 2019 regional restatement",
+      "path": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001065280"
+    },
+    {
+      "title": "The Walt Disney Company filings on SEC EDGAR (CIK 0001744489): 10-Q and 10-K",
+      "path": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001744489"
+    },
+    {
+      "title": "Spotify Technology S.A. filings on SEC EDGAR (CIK 0001639920): interim reports on form 6-K and annual reports on form 20-F",
+      "path": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001639920"
+    }
+  ],
+  "keywords": [
+    "streaming",
+    "subscribers",
+    "netflix",
+    "disney+",
+    "spotify",
+    "sec",
+    "edgar",
+    "company data"
+  ],
+  "upkeep": {
+    "mode": "living",
+    "refresh": "quarterly",
+    "workflow": ".github/workflows/update.yml"
+  },
+  "resources": [
+    {
+      "name": "subscribers",
+      "path": "data/streaming-subscribers.csv",
+      "title": "Subscriber counts by series and quarter",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "description": "One row per series and quarter: the figure (millions) in the most recent filing that reports it, with the first-reported figure and both filings.",
+      "schema": {
+        "fields": [
+          {
+            "name": "series_id",
+            "type": "string",
+            "description": "Series identifier; see series.csv for its definition.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "company",
+            "type": "string",
+            "description": "netflix, disney or spotify."
+          },
+          {
+            "name": "metric",
+            "type": "string",
+            "description": "paid_memberships, paid_net_additions (Netflix); paid_subscribers (Disney+); monthly_active_users, premium_subscribers, ad_supported_monthly_active_users (Spotify)."
+          },
+          {
+            "name": "segment",
+            "type": "string",
+            "description": "Region or part of the service as the company reports it (for example Global, UCAN, Disney+ Core)."
+          },
+          {
+            "name": "period",
+            "type": "string",
+            "description": "Quarter: calendar quarter for Netflix and Spotify (2024Q4), Disney fiscal quarter for Disney (FY2025Q4; Disney's fiscal year ends on the Saturday closest to 30 September).",
+            "constraints": {
+              "required": true,
+              "pattern": "^(FY)?\\d{4}Q[1-4]$"
+            }
+          },
+          {
+            "name": "period_end",
+            "type": "date",
+            "description": "Last day of the quarter (the date the count is taken; for net additions, the end of the quarter they cover).",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "value",
+            "type": "number",
+            "description": "Figure in millions, from the most recent filing that reports this series and quarter.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "first_reported_value",
+            "type": "number",
+            "description": "Figure in millions as first reported."
+          },
+          {
+            "name": "revised",
+            "type": "boolean",
+            "description": "True if the latest figure differs from the first-reported one by more than rounding."
+          },
+          {
+            "name": "reports",
+            "type": "integer",
+            "description": "Number of filings that report this figure."
+          },
+          {
+            "name": "source_label",
+            "type": "string",
+            "description": "Row label in the filing the value comes from."
+          },
+          {
+            "name": "form",
+            "type": "string",
+            "description": "SEC form of the filing the value comes from (8-K, 10-Q, 10-K, 6-K or 20-F)."
+          },
+          {
+            "name": "accession",
+            "type": "string",
+            "description": "SEC accession number of that filing.",
+            "constraints": {
+              "required": true,
+              "pattern": "^\\d{10}-\\d{2}-\\d{6}$"
+            }
+          },
+          {
+            "name": "filing_url",
+            "type": "string",
+            "description": "URL of the document on EDGAR.",
+            "format": "uri"
+          },
+          {
+            "name": "filed",
+            "type": "date",
+            "description": "Date the filing was made."
+          },
+          {
+            "name": "first_reported_form",
+            "type": "string",
+            "description": "Form of the filing that first reported the figure."
+          },
+          {
+            "name": "first_reported_accession",
+            "type": "string",
+            "description": "Accession number of that filing."
+          },
+          {
+            "name": "first_reported_url",
+            "type": "string",
+            "description": "URL of that document on EDGAR.",
+            "format": "uri"
+          },
+          {
+            "name": "first_reported_filed",
+            "type": "date",
+            "description": "Date of that filing."
+          }
+        ],
+        "primaryKey": [
+          "series_id",
+          "period_end"
+        ]
+      }
+    },
+    {
+      "name": "series",
+      "path": "data/series.csv",
+      "title": "Series definitions",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "description": "One row per series: company, measure, segment, definition, unit, first and last quarter, and whether the company still reports it.",
+      "schema": {
+        "fields": [
+          {
+            "name": "series_id",
+            "type": "string",
+            "description": "Series identifier.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "company",
+            "type": "string",
+            "description": "Reporting company."
+          },
+          {
+            "name": "service",
+            "type": "string",
+            "description": "Netflix, Disney+ or Spotify."
+          },
+          {
+            "name": "metric",
+            "type": "string",
+            "description": "What is counted."
+          },
+          {
+            "name": "segment",
+            "type": "string",
+            "description": "Region or part of the service."
+          },
+          {
+            "name": "unit",
+            "type": "string",
+            "description": "Unit of value (millions)."
+          },
+          {
+            "name": "precision",
+            "type": "string",
+            "description": "Smallest step in the reported figures."
+          },
+          {
+            "name": "frequency",
+            "type": "string",
+            "description": "Reporting frequency."
+          },
+          {
+            "name": "first_period",
+            "type": "string",
+            "description": "First quarter in the data."
+          },
+          {
+            "name": "last_period",
+            "type": "string",
+            "description": "Last quarter in the data."
+          },
+          {
+            "name": "last_period_end",
+            "type": "date",
+            "description": "End date of the last quarter in the data."
+          },
+          {
+            "name": "last_value",
+            "type": "number",
+            "description": "Last value in the data (millions)."
+          },
+          {
+            "name": "periods",
+            "type": "integer",
+            "description": "Number of quarters in the data."
+          },
+          {
+            "name": "status",
+            "type": "string",
+            "description": "closed (the company no longer reports this series) or continuing."
+          },
+          {
+            "name": "definition",
+            "type": "string",
+            "description": "The company's definition, quoted or summarised from its filings."
+          },
+          {
+            "name": "end_note",
+            "type": "string",
+            "description": "When and why the series stops, or that it continues."
+          }
+        ],
+        "primaryKey": [
+          "series_id"
+        ]
+      }
+    },
+    {
+      "name": "all-reported",
+      "path": "data/all-reported.csv",
+      "title": "Every reported figure (audit)",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "description": "Every figure found in every filing used; the same quarter appears once for each filing that reports it.",
+      "schema": {
+        "fields": [
+          {
+            "name": "series_id",
+            "type": "string",
+            "description": "Series identifier; see series.csv for its definition.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "company",
+            "type": "string",
+            "description": "netflix, disney or spotify."
+          },
+          {
+            "name": "metric",
+            "type": "string",
+            "description": "paid_memberships, paid_net_additions (Netflix); paid_subscribers (Disney+); monthly_active_users, premium_subscribers, ad_supported_monthly_active_users (Spotify)."
+          },
+          {
+            "name": "segment",
+            "type": "string",
+            "description": "Region or part of the service as the company reports it (for example Global, UCAN, Disney+ Core)."
+          },
+          {
+            "name": "period",
+            "type": "string",
+            "description": "Quarter: calendar quarter for Netflix and Spotify (2024Q4), Disney fiscal quarter for Disney (FY2025Q4; Disney's fiscal year ends on the Saturday closest to 30 September).",
+            "constraints": {
+              "required": true,
+              "pattern": "^(FY)?\\d{4}Q[1-4]$"
+            }
+          },
+          {
+            "name": "period_end",
+            "type": "date",
+            "description": "Last day of the quarter (the date the count is taken; for net additions, the end of the quarter they cover).",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "value",
+            "type": "number",
+            "description": "Figure in millions as given in this filing.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "source_label",
+            "type": "string",
+            "description": "Row label in the filing."
+          },
+          {
+            "name": "form",
+            "type": "string",
+            "description": "SEC form of the filing the value comes from (8-K, 10-Q, 10-K, 6-K or 20-F)."
+          },
+          {
+            "name": "accession",
+            "type": "string",
+            "description": "SEC accession number of that filing.",
+            "constraints": {
+              "required": true,
+              "pattern": "^\\d{10}-\\d{2}-\\d{6}$"
+            }
+          },
+          {
+            "name": "filing_url",
+            "type": "string",
+            "description": "URL of the document on EDGAR.",
+            "format": "uri"
+          },
+          {
+            "name": "filed",
+            "type": "date",
+            "description": "Date the filing was made."
+          },
+          {
+            "name": "evidence",
+            "type": "string",
+            "description": "The table row or passage the figure comes from (Netflix December 2019 restatement figures are in thousands in the filing, converted to millions here)."
+          }
+        ],
+        "primaryKey": [
+          "series_id",
+          "period_end",
+          "accession"
+        ]
+      }
+    }
+  ]
+}

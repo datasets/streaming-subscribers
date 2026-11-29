@@ -1,0 +1,46 @@
+TABLE 1
+(in millions except per share data)	Q4'20	Q1'21	Q2'21	Q3'21	Q4'21	Q1'22 Forecast
+Revenue	$	6,644	$	7,163	$	7,342	$	7,483	$	7,709	$	7,903
+Y/Y % Growth	21.5	%	24.2	%	19.4	%	16.3	%	16.0	%	10.3	%
+Operating Income	$	954	$	1,960	$	1,848	$	1,755	$	632	$	1,765
+Operating Margin	14.4	%	27.4	%	25.2	%	23.5	%	8.2	%	22.3	%
+Net Income	$	542	$	1,707	$	1,353	$	1,449	$	607	$	1,304
+Diluted EPS	$	1.19	$	3.75	$	2.97	$	3.19	$	1.33	$	2.86
+Global Streaming Paid Memberships	203.66	207.64	209.18	213.56	221.84	224.34
+Y/Y % Growth	21.9	%	13.6	%	8.4	%	9.4	%	8.9	%	8.0	%
+Global Streaming Paid Net Additions	8.51	3.98	1.54	4.38	8.28	2.50
+Net cash provided by (used in) operating activities	$	(138)	$	777	$	(64)	$	82	$	(403)
+Free Cash Flow*	$	(284)	$	692	$	(175)	$	(106)	$	(569)
+Shares (FD)	455.3	455.6	455.1	454.9	455.8
+Note: Figures are consolidated, including DVD.
+* Free cash flow represents Net Cash provided by (used in) operating activities less purchases of property and equipment and change in other assets.
+TABLE 2
+(in millions)	Q4'20	Q1'21	Q2'21	Q3'21	Q4'21
+UCAN Streaming:
+Revenue	$	2,980	$	3,171	$	3,235	$	3,258	$	3,309
+Paid Memberships	73.94	74.38	73.95	74.02	75.22
+Paid Net Additions	0.86	0.45	(0.43)	0.07	1.19
+Average Revenue per Membership	$	13.51	$	14.25	$	14.54	$	14.68	$	14.78
+Y/Y % Growth	2	%	9	%	10	%	10	%	9	%
+F/X Neutral Y/Y % Growth	2	%	9	%	9	%	9	%	9	%
+EMEA:
+Revenue	$	2,137	$	2,344	$	2,400	$	2,432	$	2,523
+Paid Memberships	66.70	68.51	68.70	70.50	74.04
+Paid Net Additions	4.46	1.81	0.19	1.80	3.54
+Average Revenue per Membership	$	11.05	$	11.56	$	11.66	$	11.65	$	11.64
+Y/Y % Growth	5	%	11	%	11	%	7	%	5	%
+F/X Neutral Y/Y % Growth	—	%	4	%	2	%	3	%	6	%
+LATAM:
+Revenue	$	789	$	837	$	861	$	915	$	964
+Paid Memberships	37.54	37.89	38.66	38.99	39.96
+Paid Net Additions	1.21	0.36	0.76	0.33	0.97
+Average Revenue per Membership	$	7.12	$	7.39	$	7.50	$	7.86	$	8.14
+Y/Y % Growth	(13)	%	(8)	%	1	%	8	%	14	%
+F/X Neutral Y/Y % Growth	4	%	5	%	2	%	8	%	17	%
+APAC:
+Revenue	$	685	$	762	$	799	$	834	$	871
+Paid Memberships	25.49	26.85	27.88	30.05	32.63
+Paid Net Additions	1.99	1.36	1.02	2.18	2.58
+Average Revenue per Membership	$	9.32	$	9.71	$	9.74	$	9.60	$	9.26
+Y/Y % Growth	3	%	9	%	9	%	4	%	(1)	%
+F/X Neutral Y/Y % Growth	—	%	3	%	1	%	2	%	2	%
