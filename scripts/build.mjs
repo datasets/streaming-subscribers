@@ -2,7 +2,7 @@
 //   node scripts/build.mjs
 //
 // data/streaming-subscribers.csv  one row per series and period: the figure in the most recent
-//                                 filing that reports it, with the first-reported figure alongside
+//                                 filing that reports it, with the earliest figure found in the selected filings alongside
 // data/series.csv                 one row per series: company, service, measure, segment,
 //                                 definition, unit, first and last period, status
 // data/all-reported.csv           audit file: every figure found in every filing used
@@ -154,7 +154,7 @@ for (const f of filings.filter((f) => f.company === "spotify" && f.extract)) {
 // ---------- series definitions ----------
 const NF_DEF = "Paid memberships at the end of the quarter, as reported in Netflix's quarterly shareholder letter. A paid membership \"has the right to receive Netflix service following sign-up and a method of payment being provided\" and is not on a free trial or certain other promotions; extra member sub-accounts are not counted. Streaming only (DVD excluded).";
 const NF_NET = "Paid net membership additions (losses) in the quarter: the change in paid memberships, as reported in Netflix's shareholder letter.";
-const NF_END = "Netflix stopped reporting membership numbers after Q4 2024 (letter of 21 January 2025).";
+const NF_END = "Netflix stopped publishing regular quarterly membership tables after Q4 2024 (letter of 21 January 2025); occasional milestone disclosures, such as crossing 325 million paid memberships during Q4 2025 (letter of 20 January 2026), are excluded from this series.";
 const SERIES = [
   ["netflix-paid-memberships-global", "netflix", "Netflix", "paid_memberships", "Global", NF_DEF, NF_END],
   ["netflix-paid-memberships-us", "netflix", "Netflix", "paid_memberships", "US", NF_DEF + " Netflix's Domestic (US) streaming segment, reported until 2019; replaced by UCAN.", "Last reported for Q4 2019, when Netflix moved to four regions."],
@@ -206,7 +206,7 @@ const rows = [];
 for (const rs of groups.values()) {
   rs.sort((a, b) => a.filed.localeCompare(b.filed) || a.accession.localeCompare(b.accession));
   const first = rs[0], last = rs.at(-1);
-  // revised: differs from the first-reported figure beyond rounding to the coarser precision
+  // revised: differs from the earliest figure found in the selected filings beyond rounding to the coarser precision
   const p = Math.min(dec(first.value), dec(last.value));
   const revised = (+first.value).toFixed(p) !== (+last.value).toFixed(p) && Math.abs(+first.value - +last.value) > 0.5 * 10 ** -p + 1e-9;
   rows.push({

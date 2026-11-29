@@ -1,7 +1,7 @@
 {
   "name": "streaming-subscribers",
   "title": "Streaming Subscribers as Reported by Netflix, Disney+ and Spotify, Quarterly (SEC Filings)",
-  "description": "Quarterly subscriber counts as each company reports them in its SEC filings: Netflix paid memberships and paid net additions, global and by region (2010 to Q4 2024, when Netflix stopped reporting them); Disney+ paid subscribers by Disney's own segments (launch in fiscal 2020 to fiscal 2025, when Disney stopped reporting them); and Spotify monthly active users, Premium Subscribers and ad-supported MAUs (end-2016 to Q3 2026, continuing). One series per company measure, each with its own definition, unit and end date; series are not added up across companies. Each row gives the latest reported figure with the first-reported figure alongside, and cites the filing's accession number and URL. Updated quarterly from SEC EDGAR.",
+  "description": "Quarterly subscriber counts as each company reports them in its SEC filings: Netflix paid memberships and paid net additions, global and by region (2010 to Q4 2024, when Netflix stopped publishing regular quarterly membership tables; occasional milestone disclosures are excluded); Disney+ paid subscribers by Disney's own segments (launch in fiscal 2020 to fiscal 2025, when Disney stopped reporting them); and Spotify monthly active users, Premium Subscribers and ad-supported MAUs (end-2016 to Q3 2026, continuing). One series per company measure, each with its own definition, unit and end date; series are not added up across companies. Each row gives the latest reported figure with the earliest figure found in the selected filings alongside, and cites the filing's accession number and URL. Updated quarterly from SEC EDGAR.",
   "version": "1.0.0",
   "status": "monitored",
   "homepage": "https://github.com/datasets/streaming-subscribers",
@@ -49,7 +49,7 @@
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "utf-8",
-      "description": "One row per series and quarter: the figure (millions) in the most recent filing that reports it, with the first-reported figure and both filings.",
+      "description": "One row per series and quarter: the figure (millions) in the most recent filing that reports it, with the earliest figure found in the selected filings and both filings.",
       "schema": {
         "fields": [
           {
@@ -103,12 +103,12 @@
           {
             "name": "first_reported_value",
             "type": "number",
-            "description": "Figure in millions as first reported."
+            "description": "Figure in millions from the earliest selected filing that reports this series and quarter; this need not be its first public disclosure."
           },
           {
             "name": "revised",
             "type": "boolean",
-            "description": "True if the latest figure differs from the first-reported one by more than rounding."
+            "description": "True if the latest figure differs from the earliest figure found in the selected filings by more than rounding."
           },
           {
             "name": "reports",
@@ -148,7 +148,7 @@
           {
             "name": "first_reported_form",
             "type": "string",
-            "description": "Form of the filing that first reported the figure."
+            "description": "Form of the earliest selected filing that reports this series and quarter."
           },
           {
             "name": "first_reported_accession",

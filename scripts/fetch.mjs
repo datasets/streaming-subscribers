@@ -5,8 +5,9 @@
 // Sources (SEC EDGAR):
 //   Netflix (CIK 1065280): the quarterly shareholder letter, exhibit 99.1 to each 8-K with
 //     item 2.02, from July 2011; plus the 8-K of 16 December 2019 that restated paid
-//     memberships by region for 2017-2019. Netflix stopped reporting memberships after Q4 2024,
-//     so later letters are fetched (to show they carry no counts) but yield nothing.
+//     memberships by region for 2017-2019. Netflix stopped publishing regular quarterly membership tables
+//     after Q4 2024, so later letters are fetched (to show they carry no tables) but yield nothing;
+//     occasional milestone disclosures (e.g. "crossed 325M" in the Q4 2025 letter) are not extracted.
 //   Disney (CIK 1744489): every 10-Q and 10-K from February 2020 (Disney+ launched in
 //     November 2019). Disney stopped reporting subscriber counts after fiscal 2025.
 //   Spotify (CIK 1639920, a foreign private issuer): the quarterly interim report filed on
