@@ -1,3 +1,7 @@
+Quarterly company-reported subscriber and user measures from SEC filings. Netflix’s regular series ends in Q4 2024, Disney+ in fiscal 2025; Spotify continues through Q3 2026. Definitions differ across companies, so the series are not added together.
+
+## Coverage and sources
+
 Streaming subscriber counts as Netflix, Disney and Spotify each report them to the US Securities and Exchange Commission (SEC), quarter by quarter: Netflix paid memberships and paid net additions, globally and by region, until Netflix stopped publishing regular quarterly membership tables after Q4 2024 (occasional milestone disclosures are excluded from this series); Disney+ paid subscribers, by Disney's own segments, from launch until Disney stopped reporting them after fiscal 2025; and Spotify monthly active users (MAUs), Premium Subscribers and ad-supported MAUs, which Spotify still reports. Every series keeps its company's own definition, unit and end date, and series are never added up across companies. Each row gives the latest reported figure with the earliest figure found in the selected filings alongside, and cites the filing's accession number and a link to the document on EDGAR.
 
 ## What stands out

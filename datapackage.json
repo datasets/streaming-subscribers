@@ -1,7 +1,7 @@
 {
   "name": "streaming-subscribers",
-  "title": "Streaming Subscribers as Reported by Netflix, Disney+ and Spotify, Quarterly (SEC Filings)",
-  "description": "Quarterly subscriber counts as each company reports them in its SEC filings: Netflix paid memberships and paid net additions, global and by region (2010 to Q4 2024, when Netflix stopped publishing regular quarterly membership tables; occasional milestone disclosures are excluded); Disney+ paid subscribers by Disney's own segments (launch in fiscal 2020 to fiscal 2025, when Disney stopped reporting them); and Spotify monthly active users, Premium Subscribers and ad-supported MAUs (end-2016 to Q3 2026, continuing). One series per company measure, each with its own definition, unit and end date; series are not added up across companies. Each row gives the latest reported figure with the earliest figure found in the selected filings alongside, and cites the filing's accession number and URL. Updated quarterly from SEC EDGAR.",
+  "title": "Netflix, Disney+ and Spotify Subscriber Counts (SEC Filings)",
+  "description": "Quarterly company-reported subscriber and user measures from SEC filings. Netflix’s regular series ends in Q4 2024, Disney+ in fiscal 2025; Spotify continues through Q3 2026. Definitions differ across companies, so the series are not added together.",
   "version": "1.0.0",
   "status": "monitored",
   "homepage": "https://github.com/datasets/streaming-subscribers",
