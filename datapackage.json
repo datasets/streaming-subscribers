@@ -1,7 +1,101 @@
 {
   "name": "streaming-subscribers",
-  "title": "Netflix, Disney+ and Spotify Subscriber Counts (SEC Filings)",
-  "description": "Quarterly company-reported subscriber and user measures from SEC filings. Netflix’s regular series ends in Q4 2024, Disney+ in fiscal 2025; Spotify continues through Q3 2026. Definitions differ across companies, so the series are not added together.",
+  "title": "Netflix, Disney+ and Spotify Subscribers",
+  "description": "Netflix and Spotify have each passed 300 million paying subscribers: Netflix by the end of 2024, when it stopped publishing the count, and Spotify in 2026. Quarterly subscriber and user counts for Netflix, Disney+ and Spotify, as each company reports them to the US SEC.",
+  "views": [
+    {
+      "name": "netflix-spotify-paying",
+      "title": "Netflix and Spotify have each passed 300 million paying subscribers",
+      "description": "Netflix paid memberships (until it stopped publishing them after 2024) and Spotify Premium subscribers, in millions, at the end of each quarter. Spotify counts every account in a Family or Duo plan; Netflix counts one per paying account.",
+      "resources": [
+        "subscribers"
+      ],
+      "specType": "vega-lite",
+      "spec": {
+        "width": "container",
+        "height": 320,
+        "transform": [
+          {
+            "filter": "datum.series_id == 'netflix-paid-memberships-global' || datum.series_id == 'spotify-premium-subscribers'"
+          },
+          {
+            "calculate": "datum.series_id == 'netflix-paid-memberships-global' ? 'Netflix paid memberships' : 'Spotify Premium subscribers'",
+            "as": "Series"
+          }
+        ],
+        "layer": [
+          {
+            "mark": {
+              "type": "line",
+              "strokeWidth": 2
+            },
+            "encoding": {
+              "x": {
+                "field": "period_end",
+                "type": "temporal",
+                "axis": {
+                  "title": null,
+                  "format": "%Y",
+                  "tickCount": {
+                    "interval": "year",
+                    "step": 2
+                  }
+                }
+              },
+              "y": {
+                "field": "value",
+                "type": "quantitative",
+                "axis": {
+                  "title": "Millions"
+                },
+                "scale": {
+                  "domain": [
+                    0,
+                    350
+                  ]
+                }
+              },
+              "color": {
+                "field": "Series",
+                "type": "nominal",
+                "scale": {
+                  "domain": [
+                    "Netflix paid memberships",
+                    "Spotify Premium subscribers"
+                  ],
+                  "range": [
+                    "#111827",
+                    "#8b929d"
+                  ]
+                },
+                "legend": {
+                  "title": null,
+                  "orient": "top-left"
+                }
+              },
+              "tooltip": [
+                {
+                  "field": "Series",
+                  "type": "nominal"
+                },
+                {
+                  "field": "period",
+                  "type": "nominal",
+                  "title": "Quarter"
+                },
+                {
+                  "field": "value",
+                  "type": "quantitative",
+                  "format": ",.1f",
+                  "title": "Millions"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    }
+  ],
   "version": "1.0.0",
   "status": "monitored",
   "homepage": "https://github.com/datasets/streaming-subscribers",

@@ -1,4 +1,4 @@
-Quarterly company-reported subscriber and user measures from SEC filings. Netflix’s regular series ends in Q4 2024, Disney+ in fiscal 2025; Spotify continues through Q3 2026. Definitions differ across companies, so the series are not added together.
+Netflix and Spotify have each passed 300 million paying subscribers: Netflix by the end of 2024, when it stopped publishing the count, and Spotify in 2026. Quarterly subscriber and user counts for Netflix, Disney+ and Spotify, as each company reports them to the US SEC.
 
 ## Coverage and sources
 
