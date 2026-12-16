@@ -6,7 +6,7 @@
     {
       "name": "netflix-spotify-paying",
       "title": "Netflix and Spotify have each passed 300 million paying subscribers",
-      "description": "Netflix paid memberships (until it stopped publishing them after 2024) and Spotify Premium subscribers, in millions, at the end of each quarter. Spotify counts every account in a Family or Duo plan; Netflix counts one per paying account.",
+      "description": "Netflix paid memberships (it stopped reporting them each quarter after 2024; it said it passed 325 million in late 2025) and Spotify Premium subscribers, in millions, at the end of each quarter. Spotify counts every account in a Family or Duo plan; Netflix counts one per paying account.",
       "resources": [
         "subscribers"
       ],
