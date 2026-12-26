@@ -10,9 +10,9 @@ Spotify reported 306 million Premium Subscribers on 30 September 2026. Netflix's
 
 ## Data
 
-- [`data/streaming-subscribers.csv`](data/streaming-subscribers.csv): one row per series and quarter, 646 rows. `value` comes from the latest selected filing reporting this series and quarter. `first_reported_value` and its filing fields (`first_reported_form`, `first_reported_accession`, `first_reported_url`, `first_reported_filed`) refer to the earliest selected filing, which may report an earlier period retrospectively. They do not necessarily identify the first public disclosure. `revised` is true where the two differ by more than rounding. Values are in millions. `period` is the calendar quarter (2024Q4) for Netflix and Spotify and Disney's fiscal quarter (FY2025Q4) for Disney; `period_end` is the date of the count.
+- [`data/streaming-subscribers.csv`](data/streaming-subscribers.csv): one row per series and quarter. `value` comes from the latest selected filing reporting this series and quarter. `first_reported_value` and its filing fields (`first_reported_form`, `first_reported_accession`, `first_reported_url`, `first_reported_filed`) refer to the earliest selected filing, which may report an earlier period retrospectively. They do not necessarily identify the first public disclosure. `revised` is true where the two differ by more than rounding. Values are in millions. `period` is the calendar quarter (2024Q4) for Netflix and Spotify and Disney's fiscal quarter (FY2025Q4) for Disney; `period_end` is the date of the count.
 - [`data/series.csv`](data/series.csv): one row per series (24): company, service, measure, segment, the company's definition, unit, precision, first and last quarter, last value, and whether the series is closed or continuing, with a note on when and why it stops.
-- [`data/all-reported.csv`](data/all-reported.csv): audit file with every figure found in every filing used (2,073 figures from 112 filings), with the table row it comes from. The same quarter appears once for each filing that reports it.
+- [`data/all-reported.csv`](data/all-reported.csv): audit file with every figure found in every filing used (about 2,000 figures from more than 100 filings), with the table row it comes from. The same quarter appears once for each filing that reports it.
 
 The series:
 
