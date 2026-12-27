@@ -27,7 +27,7 @@
           {
             "mark": {
               "type": "line",
-              "strokeWidth": 2
+              "strokeWidth": 3
             },
             "encoding": {
               "x": {
@@ -39,14 +39,21 @@
                   "tickCount": {
                     "interval": "year",
                     "step": 2
-                  }
+                  },
+                  "grid": false
                 }
               },
               "y": {
                 "field": "value",
                 "type": "quantitative",
                 "axis": {
-                  "title": "Millions"
+                  "title": "Millions",
+                  "values": [
+                    0,
+                    100,
+                    200,
+                    300
+                  ]
                 },
                 "scale": {
                   "domain": [
@@ -65,13 +72,10 @@
                   ],
                   "range": [
                     "#111827",
-                    "#8b929d"
+                    "#f97316"
                   ]
                 },
-                "legend": {
-                  "title": null,
-                  "orient": "top-left"
-                }
+                "legend": null
               },
               "tooltip": [
                 {
@@ -91,8 +95,86 @@
                 }
               ]
             }
+          },
+          {
+            "transform": [
+              {
+                "filter": "datum.company == 'netflix' && datum.period == '2021Q4'"
+              }
+            ],
+            "mark": {
+              "type": "text",
+              "align": "right",
+              "dx": -6,
+              "dy": -14,
+              "color": "#111827",
+              "fontWeight": "bold",
+              "fontSize": 14
+            },
+            "encoding": {
+              "x": {
+                "field": "period_end",
+                "type": "temporal"
+              },
+              "y": {
+                "field": "value",
+                "type": "quantitative"
+              },
+              "text": {
+                "value": "Netflix"
+              }
+            }
+          },
+          {
+            "transform": [
+              {
+                "filter": "datum.company == 'spotify' && datum.period == '2022Q4'"
+              }
+            ],
+            "mark": {
+              "type": "text",
+              "align": "left",
+              "dx": 10,
+              "dy": 14,
+              "color": "#c2410c",
+              "fontWeight": "bold",
+              "fontSize": 14
+            },
+            "encoding": {
+              "x": {
+                "field": "period_end",
+                "type": "temporal"
+              },
+              "y": {
+                "field": "value",
+                "type": "quantitative"
+              },
+              "text": {
+                "value": "Spotify"
+              }
+            }
           }
-        ]
+        ],
+        "config": {
+          "view": {
+            "stroke": null
+          },
+          "axis": {
+            "labelFontSize": 12,
+            "titleFontSize": 12,
+            "titleFontWeight": "normal",
+            "labelColor": "#4b5563",
+            "titleColor": "#4b5563",
+            "gridColor": "#e5e7eb",
+            "domain": false,
+            "ticks": false,
+            "labelPadding": 6
+          },
+          "text": {
+            "fontSize": 13,
+            "color": "#111827"
+          }
+        }
       }
     }
   ],
